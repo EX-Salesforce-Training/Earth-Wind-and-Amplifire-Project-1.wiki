@@ -44,10 +44,6 @@
         * list of all related parties
         * list of available facilities
         * quest board
-    * Item Page (hard)
-      * list item information
-      * list item value
-      * list properties, quantity
 * Parties (easy)
   * Party leader
     * should be able to approve / reject people asking to join a party
