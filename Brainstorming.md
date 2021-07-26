@@ -16,10 +16,11 @@
 * What types of businesses request what danger level of quests
 
 # User Stories
-* Adventurers (hard)
+* Adventurers (easy)
   * Create a party (easy)
   * Find party members (easy)
   * filter party member by level, class, etc (easy)
+* Access VF Pages (hard)
   * Visual Force Pages (hard)
     * Party-related (hard)
       * join a party
