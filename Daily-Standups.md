@@ -1,3 +1,9 @@
+7/26/2021
+* Blake: got his GitHub worked out, pushed the guild member + items   objects, didn't get around to security, most objects are where they   need to be, no roadblocks
+* Greg: studied for the assessments today, had trouble with pushing to   Github, had trouble pushing metadata to his org, seems to be missing   some data for it
+* Zack: Studied for the admin exam and for the assessments today
+* Joseph: Studied, did trailheads
+
 7/23/2021
 * Blake: having issues with SFDX being finnicky, bit of a roadblock
 * Greg: did some trailheads on the assessments
