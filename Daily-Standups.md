@@ -1,3 +1,11 @@
+7/27/2021
+
+* Blake: issue with .gitignore being finnicky, ran into a roadblock dealing with GitHub config issues, implemented a new Profile + role hierarchy for Project 1
+* Greg: Had configuration issues with GitHub, completed a new profile for project 1
+* Zack: Got the object metadata for Quest and Questv Handler merged with main, studied for the service cloud portion of the admin exam, roadblock dealing with GitHub config issues
+* Joseph: Had configuration issues with GitHub and Java that caused a major roadblock, did some trailheads to prep for admin exam
+
+
 7/26/2021
 * Blake: got his GitHub worked out, pushed the guild member + items   objects, didn't get around to security, most objects are where they   need to be, no roadblocks
 * Greg: studied for the assessments today, had trouble with pushing to   Github, had trouble pushing metadata to his org, seems to be missing   some data for it
