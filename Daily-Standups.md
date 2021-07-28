@@ -1,3 +1,9 @@
+7/28/2021
+* Blake: Got the basic page setup going, still wants to add in some more fields, can update a record from the page, no major roadblocks
+* Greg: Got the table of parties to look at, can create a new party at the bottom of that page, clicking on the party takes you to a separate page that gives party info, no roadblocks
+* Zack: Got the quest page framework done, working on adding functionality for a user to accept a quest, no roadblocks
+* Joseph: Fleshing out the page, working out pagination, not showing some record fields on the page, bit of a roadblock with that
+
 7/27/2021
 
 * Blake: issue with .gitignore being finnicky, ran into a roadblock dealing with GitHub config issues, implemented a new Profile + role hierarchy for Project 1
