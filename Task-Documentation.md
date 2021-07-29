@@ -1,6 +1,6 @@
 # Set up
 
-For some reason, SFDX is finnicky about creating new queues and apps. So in order to push the metadata to the org, you must create a new app called whose app name is "D&D", and whose developer name is "DD". Further, you must create a new queue whose label is "Assignment Arbitrators" and whose queue name is "Assignment_Arbitrators". 
+For some reason, SFDX is finnicky about creating new queues and apps. So in order to push the metadata to the org, you must create a new lightning app from the App Manager whose app name is "D&D", and whose developer name is "DD". Further, you must create a new queue whose label is "Assignment Arbitrators" and whose queue name is "Assignment_Arbitrators" with Quest as its object. 
 
 # Quest Page
 
