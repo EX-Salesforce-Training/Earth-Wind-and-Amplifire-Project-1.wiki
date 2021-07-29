@@ -1,3 +1,8 @@
+7/29/2021
+* Zack: worked through major roadblock with profile permissions, added modals to my page
+* Greg: worked through profile permissions, updated his visualforce page to select the number of pages he could see at a time
+* Joe: create roadblock - working out what else he can do with the page, no practical issues though
+
 7/28/2021
 * Blake: Got the basic page setup going, still wants to add in some more fields, can update a record from the page, no major roadblocks
 * Greg: Got the table of parties to look at, can create a new party at the bottom of that page, clicking on the party takes you to a separate page that gives party info, no roadblocks
