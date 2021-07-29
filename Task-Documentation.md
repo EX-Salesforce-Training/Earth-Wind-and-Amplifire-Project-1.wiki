@@ -7,3 +7,7 @@ For some reason, SFDX is finnicky about creating new queues and apps. So in orde
 The left table displays a list of 10 pages at a time, paginated by the standard controller pagination methods. When you click the "show" button in each row, it will display the description and title of the quest in the panel on the right side of the page. It does this by setting the questId variable in the Apex extension class, and by using Javascript to set the description, this is done because the description is a rich text field and needs to be formatted. 
 
 It will also spawn the "Accept" button. Clicking the "Accept" button submits the quest record for approval to the assignment arbitrators queue. If accepted, the quest Status changes to "Open", its Sub-Status changes to "Accepted", and...
+
+# Guild Hall Page
+A page to show different components of the D&D app. It displays the Guild hall name, facilities, related parties and all the quests currently in place. 
+It is done by using a standard controller for Guild Hall and an extension for query the things needed for the page as well as customizing the pagination to ten. On the page everything is seperated by page blocks for each section for easier readability. It has next and previous command links that display if there are more records to display. As well as a link to the party list page so the user can create or join a party to start questing.
