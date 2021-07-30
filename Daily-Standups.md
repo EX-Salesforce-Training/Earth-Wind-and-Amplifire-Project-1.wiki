@@ -1,7 +1,7 @@
 7/30/2021
 * Zack: Finished implementing the creation of quests, mostly finished the acceptance of quest from users, mostly done his page
-* Greg: Writing out documentation for his page, needs to test it, working on trailheads to get ready for the assessment today
-* Joe: Implementing create-a-party, but want to add more functionality to it
+* Joe: Writing out documentation for his page, needs to test it, working on trailheads to get ready for the assessment today
+* Greg: Implementing create-a-party, but want to add more functionality to it
 * Blake: completed visualforce trailhead, which allowed him to solve a lot of problems on the page he's working on
 
 7/29/2021
