@@ -11,3 +11,5 @@ It will also spawn the "Accept" button. Clicking the "Accept" button submits the
 # Guild Hall Page
 A page to show different components of the D&D app. It displays the Guild hall name, facilities, related parties and all the quests currently in place. 
 It is done by using a standard controller for Guild Hall and an extension for query the things needed for the page as well as customizing the pagination to ten. On the page everything is seperated by page blocks for each section for easier readability. It starts on the page for guild hall lists. When the user selects a certain guild hall the name of the guild hall and all related parties, quests, and facilities are then displayed on the guild hall page. It has next and previous command links that display if there are more records to display. As well as a link to the party list page so the user can create or join a party to start questing.
+              ---Testing for the GuildExtension Extension class
+               Testing was done on the methods within the class. All three methods, getFacilities, getQuest, and getGuildList has bulk testing, single and negative testing. They all passed their individual test. 
