@@ -1,3 +1,9 @@
+8/02/2021
+* Zack: worked out the finnicky CSS for the pages
+* Blake: roadblock, can't deploy to the org right now - having issues with his project files
+* Greg: the create-a-party page is coming along nicely. The actual party page is a bit light though, needs a join-party button
+* Joseph: Done with his pages, finished the report + dashboard
+
 7/30/2021
 * Zack: Finished implementing the creation of quests, mostly finished the acceptance of quest from users, mostly done his page
 * Joe: Writing out documentation for his page, needs to test it, working on trailheads to get ready for the assessment today
