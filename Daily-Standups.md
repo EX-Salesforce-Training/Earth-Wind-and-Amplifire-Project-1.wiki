@@ -1,3 +1,9 @@
+8/03/2021
+* Blake: hammered out the pages and tests, minor roadblock getting deployment to work correctly
+* Greg: got the functionality and testing for the party pages, fixed bugs with the member assignment trigger
+* Zack: integrated UI to create consistent styling throughout the page, integrated Javascript into Blake's page to fix one of his issues. Helped Greg and Blake with testing, fixed issues with escalation rules + assignment rules
+* Joseph: implemented service + sales cloud
+
 8/02/2021
 * Zack: worked out the finnicky CSS for the pages
 * Blake: roadblock, can't deploy to the org right now - having issues with his project files
