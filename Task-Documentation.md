@@ -8,6 +8,8 @@ The left table displays a list of 10 pages at a time, paginated by the standard 
 
 It will also spawn the "Accept" button and the assignee email field. Here you can assign a guild member to this quest via their email. Clicking the "Accept" button submits the quest record for approval to the assignment arbitrators queue. The quest status will be changed to "Open". If the quest is approved, its sub-status will be set to accepted, if rejected, it's status will be reset to "New".
 
+By clicking the "New Quest" button on the left side of the screen, you will be presented with the opportunity to create a new quest via a modal.
+
 # Guild Hall Page
 A page to show different components of the D&D app. It displays the Guild hall name, facilities, related parties and all the quests currently in place. 
 It is done by using a standard controller for Guild Hall and an extension for query the things needed for the page as well as customizing the pagination to ten. On the page everything is seperated by page blocks for each section for easier readability. It starts on the page for guild hall lists. When the user selects a certain guild hall the name of the guild hall and all related parties, quests, and facilities are then displayed on the guild hall page. It has next and previous command links that display if there are more records to display.
