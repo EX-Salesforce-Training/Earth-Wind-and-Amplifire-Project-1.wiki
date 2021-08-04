@@ -1,6 +1,6 @@
 # Set up
 
-For some reason, SFDX is finnicky about creating new queues and apps. So in order to push the metadata to the org, you must create a new lightning app from the App Manager whose app name is "D&D", and whose developer name is "DD". Further, you must create a new queue whose label is "Assignment Arbitrators" and whose queue name is "Assignment_Arbitrators" with Quest as its object. 
+For some reason, SFDX is finnicky about creating new queues and apps. So in order to push the metadata to the org, you must create a new lightning app from the App Manager whose app name is "D&D", and whose developer name is "DD". Further, you must create a new queue whose label is "Assignment Arbitrators" and whose queue name is "Assignment_Arbitrators" with Quest as its object. Also, you must update the emails listed for escalation and autoassignment rules to an email registered in your org.
 
 # Quest Page
 
@@ -15,6 +15,9 @@ A page to show different components of the D&D app. It displays the Guild hall n
 It is done by using a standard controller for Guild Hall and an extension for query the things needed for the page as well as customizing the pagination to ten. On the page everything is seperated by page blocks for each section for easier readability. It starts on the page for guild hall lists. When the user selects a certain guild hall the name of the guild hall and all related parties, quests, and facilities are then displayed on the guild hall page. It has next and previous command links that display if there are more records to display.
               ---Testing for the GuildExtension Extension class
                Testing was done on the methods within the class. All three methods, getFacilities, getQuest, and getGuildList has bulk testing, single and negative testing. They all passed their individual test.
+
+# Guild Member Page
+The Guild Member List page shows all of the guild members in the system as well as information about them. Clicking on one of their names will take you to the page for that user, where more information can be viewed and edited. The list operates mostly out of a standard list controller, and pulls the class filters from the list views in the org. The individual page runs out of a custom controller.
 
 # Reports and Dashboards
  Reports are done to show what levels that a guild member was at when they failed a quest as well as the danger level for the quest. Another report was done on what account or business type was used to create a quest on a particular danger level. The third report was on party quest history, what each party did and the status and sub-status for each quest done. The last one was on guild members quest history and the quest's related status and sub-status. Finally a dashboard was created to host the charts for those reports in a easy to read way, and easy to follow what is going on at a quick glance.
