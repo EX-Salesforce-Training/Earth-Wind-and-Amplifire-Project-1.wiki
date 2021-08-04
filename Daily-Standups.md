@@ -1,3 +1,9 @@
+8/04/2021
+* Blake: Got the manifest to work so we can deploy from the manifest, ensured our reports + dashboard worked, filled out some dummy data for us to use, we're done there are vacuously no roadblocks
+* Greg: Put together the home page, visualforce page embedded into an app, sent in data for the demo, documentation, no roadblocks
+* Joseph: Finished up with his portion of the project, documentation, no roadblocks
+* Zack: Touched up all the VF pages, helped Blake get the manifest sorted out, did documentation, no roadblocks 
+
 8/03/2021
 * Blake: hammered out the pages and tests, minor roadblock getting deployment to work correctly
 * Greg: got the functionality and testing for the party pages, fixed bugs with the member assignment trigger
